@@ -1,0 +1,11 @@
+{
+  "id": "./", "name": "Parti Gecesi", "short_name": "Parti Gecesi",
+  "description": "Ev partileri için 15 Türkçe oyun. Tek ekran, internetsiz de çalışır.",
+  "lang": "tr", "start_url": "./", "scope": "./", "display": "fullscreen", "display_override": ["fullscreen", "standalone"],
+  "orientation": "any", "background_color": "#0b0e22", "theme_color": "#0b0e22", "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

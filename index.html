@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Parti Gecesi: 15 oyun, tek ekran</title>
+<meta name="description" content="Ev partileri için 15 Türkçe oyun. Tek ekran, kurulum yok, internetsiz de çalışır.">
+<meta name="theme-color" content="#0b0e22">
+<meta property="og:title" content="Parti Gecesi">
+<meta property="og:description" content="Ev partileri için 15 Türkçe oyun. Tek ekranda bütün gece.">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Parti Gecesi">
+<link rel="preload" href="./fonts/outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./css/style.css">
+<script type="module" src="./js/main.js"></script>
+</head>
+<body>
+<div id="app">
+  <div id="home"></div>
+  <div id="game" hidden><header id="gamebar"></header><section id="stage" class="stage" aria-live="off"></section></div>
+</div>
+<div id="flash" aria-hidden="true"></div>
+<div id="edge" aria-hidden="true"></div>
+<noscript>Bu uygulama JavaScript gerektirir.</noscript>
+</body>
+</html>
